@@ -27,15 +27,15 @@ The goal isn't perfection; it's progress. I'm keeping these projects to remember
 
 | # | Project | What you'll find |
 |---|---|---|
-| 01 | [Maths Website](./1.%20Maths%20Website%20(HTML%20%26%20CSS)/) | A playful educational website layout |
-| 02 | [Boot Four](./Boot%20Four/) | A page layout built with Bootstrap |
-| 03 | [E-commerce Site](./Ecomerce_site/) | A multi-section online store concept |
-| 04 | [HTML & CSS Project](./HTML%26CSS_project/) | A standalone frontend practice project |
-| 05 | [HTML CSS](./HTML_CSS/) | A shopping-inspired landing page |
-| 06 | [HUTCHMED](./HUTCHMED/) | A corporate website design experiment |
-| 07 | [Header](./Header/) | Header, sign-in, and image layout practice |
-| 08 | [Header Component](./Header_component/) | A reusable header component experiment |
-| 09 | [HTML-CSS Practice](./Html-Css/) | More HTML and CSS practice |
+| 01 | [Maths Website](https://manishqoder.github.io/first-coding-journey/1.%20Maths%20Website%20(HTML%20%26%20CSS)/) | A playful educational website layout |
+| 02 | [Boot Four](https://manishqoder.github.io/first-coding-journey/Boot%20Four/) | A page layout built with Bootstrap |
+| 03 | [E-commerce Site](https://manishqoder.github.io/first-coding-journey/Ecomerce_site/) | A multi-section online store concept |
+| 04 | [HTML & CSS Project](https://manishqoder.github.io/first-coding-journey/HTML%26CSS_project/) | A standalone frontend practice project |
+| 05 | [HTML CSS](https://manishqoder.github.io/first-coding-journey/HTML_CSS/) | A shopping-inspired landing page |
+| 06 | [HUTCHMED](https://manishqoder.github.io/first-coding-journey/HUTCHMED/) | A corporate website design experiment |
+| 07 | [Header](https://manishqoder.github.io/first-coding-journey/Header/) | Header, sign-in, and image layout practice |
+| 08 | [Header Component](https://manishqoder.github.io/first-coding-journey/Header_component/header.html) | A reusable header component experiment |
+| 09 | [HTML-CSS Practice](https://manishqoder.github.io/first-coding-journey/Html-Css/) | More HTML and CSS practice |
 
 > **Tip:** Open the [live demo](https://manishqoder.github.io/first-coding-journey/) to browse the projects from one place.
 
